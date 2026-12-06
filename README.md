@@ -1,5 +1,7 @@
 # AuditDrift
 
+**Live demo:** https://auditdrift.streamlit.app/
+
 AuditDrift compares each company's auditor's report and internal-control text (Item 9A) in its 10-K, year over year. It scores how much the wording changed compared with that company's own history, flags unusual years, and checks whether a flagged year was followed by a restatement or an auditor change.
 
 It covers 10 US companies from 2005 on: 5 with a known event (BHC, MAT, KHC, SMCI, HLF) and 5 stable controls (MSFT, JNJ, KO, PG, PEP). All settings live in `config.py`.
