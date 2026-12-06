@@ -1,0 +1,11 @@
+ticker,name,group
+BHC,Bausch Health,event
+MAT,Mattel,event
+KHC,Kraft Heinz,event
+SMCI,Super Micro Computer,event
+HLF,Herbalife,event
+MSFT,Microsoft,control
+JNJ,Johnson & Johnson,control
+KO,Coca-Cola,control
+PG,Procter & Gamble,control
+PEP,PepsiCo,control

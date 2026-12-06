@@ -1,0 +1,15 @@
+ticker,year,z_score,hit,matched
+MAT,2008,-1.89,False,
+MAT,2012,-2.37,False,
+MAT,2013,-2.22,False,
+MAT,2014,-1.73,False,
+SMCI,2017,-1.54,True,restatement 2018
+HLF,2013,-7.18,True,auditor_change 2013; auditor_change 2013; restatement 2013
+MSFT,2018,-2.13,False,
+MSFT,2019,-1.63,False,
+JNJ,2014,-2.31,False,
+KO,2008,-1.57,False,
+KO,2017,-2.58,False,
+KO,2018,-1.52,False,
+PEP,2018,-1.69,False,
+PEP,2019,-3.19,False,
