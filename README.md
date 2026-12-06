@@ -11,7 +11,7 @@ It covers 10 US companies from 2005 on: 5 with a known event (BHC, MAT, KHC, SMC
    EDGAR_USER_AGENT=Your Name your@email.com
    GEMINI_API_KEY=your_key
    ```
-2. `pip install -r requirements.txt`
+2. `pip install -r requirements-pipeline.txt` (the full pipeline; the Streamlit app alone only needs `requirements.txt`)
 
 ## How to run, in order
 
